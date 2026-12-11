@@ -1,0 +1,9 @@
+h1{
+    /*heading block element  hota hai fir v dispaly property ke karn inline behave krega */
+    display: inline;
+    background-color: azure;
+}
+span{
+    display: block;
+    background-color: blanchedalmond;
+}

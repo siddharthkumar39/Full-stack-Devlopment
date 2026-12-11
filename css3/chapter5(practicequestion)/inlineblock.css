@@ -1,0 +1,13 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    border: 2px solid black;
+    margin: 2px;
+    /*display: inline; kuki styling hat jyga*/
+    display: inline-block;
+}
+#third{
+    display: none;
+}
+/* none ki wjh se third box gayab ho gya */

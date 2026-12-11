@@ -1,0 +1,14 @@
+ h1 {
+           color:rgb(255,255,255)
+        }
+        h1{
+            background-color: gold;
+        }
+        p {
+            color: violet;
+            background-color: grey;
+        }
+        button {
+            color: #ffffff;
+            background-color: green;
+        }

@@ -1,0 +1,76 @@
+.container {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: grid;
+  /* 12 equal rows aur 12 equal columns banane ke liye repeat() use karte hain */
+  grid-template-rows: repeat(12, 1fr);
+  grid-template-columns: repeat(12, 1fr);
+  /* Har row aur column ke beech 10px ka gap */
+  grid-gap: 10px;
+}
+
+.container div {
+  background-color: pink;
+  font-size: 1.5rem;
+}
+
+/* --- Qs 1: Default Desktop Layout --- */
+.header {
+  grid-column: 1 / span 12; /* Row 1 mein poori 12 columns cover karega */
+}
+
+.sidebar {
+  grid-column: 1 / span 3;  /* Left side mein 3 columns */
+  grid-row: 2 / span 10;    /* Row 2 se start hokar 10 rows tak jayega */
+}
+
+.navigation {
+  grid-column: 4 / span 6;  /* Column 4 se start hokar beech ke 6 columns */
+}
+
+.ads {
+  grid-column: 10 / span 3; /* Right side mein Column 10 se 3 columns */
+  grid-row: 2 / span 10;    /* Row 2 se start hokar 10 rows tak jayega */
+}
+
+.main {
+  grid-column: 4 / span 6;  /* Navigation ke neeche beech ke 6 columns */
+  grid-row: 3 / span 9;     /* Row 3 se start hokar 9 rows tak jayega */
+}
+
+.footer {
+  grid-column: 1 / span 12; /* Last row mein poori 12 columns */
+}
+
+/* --- Qs 2: Responsive Layout (Below 720px) --- */
+@media (max-width: 720px) {
+  .header {
+    grid-column: 1 / span 12;
+  }
+
+  .navigation {
+    grid-column: 1 / span 12; /* Ab navigation full width (12 columns) lega */
+    grid-row: 2;
+  }
+
+  .sidebar {
+    grid-column: 1 / span 3;
+    grid-row: 3 / span 9;     /* Row 3 se start hokar 9 rows tak */
+  }
+
+  .main {
+    grid-column: 4 / span 9;  /* Sidebar ke bagal mein bache hue 9 columns */
+    grid-row: 3 / span 9;
+  }
+
+  .ads {
+    grid-column: 1 / span 3;  /* Neeche left side mein 3 columns */
+    grid-row: 12;
+  }
+
+  .footer {
+    grid-column: 4 / span 9;  /* Ads ke bagal mein bache hue 9 columns */
+    grid-row: 12;
+  }
+}

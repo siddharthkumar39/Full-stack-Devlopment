@@ -1,0 +1,23 @@
+/* single selector  ke lie use krna hai so id for outer div*/
+#outer{
+    height: 200px;
+    width: 70px;
+    border: 2px solid black;
+}
+/*mutiple div ke lie same property inner wla so class*/
+.inner{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    border-radius: 50%;/*for complete circle 50%and width=height */
+}
+#red{
+    background-color: red;
+}
+#yellow{
+    background-color: yellow;
+}
+#green{
+    background-color: green;
+}

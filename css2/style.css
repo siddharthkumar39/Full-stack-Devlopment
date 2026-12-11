@@ -1,0 +1,92 @@
+/*universal selector*/
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+h1,h3{
+    color: #b92b27;
+}
+/*id selector*/
+#login {
+    background-color: white;
+}
+/*id selector*/
+#signup {
+    background-color: #b92b27;
+    color: white;
+}
+/*claas selector*/
+.upvote{
+    background-color: green;
+}
+/* Descendent selector*/
+.post a{
+    color: purple;
+    background-color: yellow;
+}
+nav ul li a{
+    color: hotpink;
+}
+/*sibling selector (immediate bd wla ko change kia*/
+p+h3{
+    text-decoration: underline;
+}
+/*class bna ke property change*/
+.upvote +button{
+   background-color: rgb(227, 185, 15); 
+}
+/*child combinator*/
+div>input{
+    background-color: yellowgreen;
+}
+/* attribute selector*/
+/*yha pr hamara attribute text h*/
+input[type="text"]{
+    color: #b92b27;
+}
+input[type="password"]{
+    color:green
+}
+#myId p{
+    color: #b92b27;
+}
+/*  we can do in this way also
+div[id="myId"] p {
+color:green;
+}*/
+button:hover{
+    background-color: black;
+    color: aliceblue;
+}
+h3:hover{
+    text-decoration: line-through;
+}
+button:avtive{
+    background-color: darkmagenta;
+    color: wheat;
+}
+p:active{
+    color:red;
+    background-color: rgb(48, 122, 186);
+}
+input[type="radio"]:checked+label{
+    color: #b92b27;
+    font-weight: bold;
+}
+.post:nth-of-type(1n){
+    background-color: violet;
+}
+h1::first-letter{
+    color: aqua;
+}
+p::first-line{
+    color::red;
+}
+p::selection{
+    background-color: yellowgreen;
+}
+h3{
+    background-color: aquamarine;
+}
+h3{
+    background: salmon;
+}
